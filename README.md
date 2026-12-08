@@ -18,6 +18,21 @@ The walkthrough takes about 15 seconds, with the app's built-in example data.
 
 The docs are also available as [llms.txt](llms.txt) for coding agents.
 
+## Inside the app
+
+Four views, all in the one file:
+
+- **Overview** - the confidence gate (AI flags above the confidence threshold land on the board, the rest wait), the probability x impact matrix, and the highest-exposure risks.
+- **Register** - every risk with its owner, its score and its dependencies on other risks and teams.
+- **Review queue** - the flags the gate held back. A human accepts or dismisses each one, and the decision is written to the audit trail.
+- **Detection rules** - the signal rules that raise flags, and a plain-language page on how scoring works.
+
+## Good to know
+
+- It runs entirely in your browser: the file makes no network calls, and nothing you type leaves the page.
+- It opens with a built-in demo data set, so you can click through the whole loop before trusting it with a real backlog.
+- State lives in the page only. A reload resets to the demo set, so treat it as a working session, not a database.
+
 ## Support
 
 Risk Radar is free and MIT-licensed. If it saved you time, a coffee helps: https://ko-fi.com/nils_effmert
