@@ -8,6 +8,18 @@
 - Keeps a risk register with dependency tracking and an audit trail
 - Sends low-confidence AI flags to a human review queue instead of acting on them
 
+## The four views
+
+- Overview: the confidence gate, the probability x impact matrix, and the highest-exposure risks
+- Register: every risk with its owner, its score and its dependencies on other risks and teams
+- Review queue: the flags the gate held back; a human accepts or dismisses each one, and the decision is written to the audit trail
+- Detection rules: the signal rules that raise flags, and a plain-language page on how scoring works
+
+## Good to know
+
+- It runs entirely in the browser: the file makes no network calls, and nothing you type leaves the page
+- It opens with a built-in demo data set; state lives in the page only and a reload resets to the demo set
+
 ## Links
 
 - Repository: https://github.com/splashdeluxe/risk-radar
